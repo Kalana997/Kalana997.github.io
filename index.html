@@ -209,13 +209,6 @@ font-family:var(--font-h);font-weight:700;font-size:46px;letter-spacing:-.03em;c
 .skill-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:9px;gap:12px}
 .skill-top span{font-weight:600;font-size:15px}
 .skill-top small{color:var(--dim);font-size:13px;display:block;font-weight:400;margin-top:1px}
-.lvl-tag{font-style:normal;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:7px;white-space:nowrap;color:var(--muted);border:1px solid var(--line-2)}
-.lvl-tag.adv{color:#CFE4FF;border-color:var(--accent-line);background:var(--accent-soft)}
-.bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden;position:relative}
-.bar i{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:inherit;transition:width 1.6s var(--ease);overflow:hidden;background:linear-gradient(90deg,var(--accent-ink),var(--accent))}
-.bar i::after{content:"";position:absolute;top:0;bottom:0;width:50%;left:-60%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);opacity:0}
-.bar.done i::after{animation:sweep 3s ease-in-out infinite;opacity:1}
-@keyframes sweep{0%{left:-60%}55%,100%{left:130%}}
 .skill-note{margin-top:18px;font-size:13.5px;color:var(--dim)}
 .chips-wrap{margin-top:24px;padding:30px}
 .chips-wrap h3{font-family:var(--font-h);font-size:19px;font-weight:600;margin-bottom:6px}
@@ -308,10 +301,6 @@ transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
 .cert p{font-size:13.5px;color:var(--muted);line-height:1.5}
 .lang-wrap{display:flex;gap:16px;flex-wrap:wrap}
 .lang{display:flex;align-items:center;gap:18px;padding:18px 22px 18px 18px;flex:1;min-width:260px}
-.lang-ring{--p:0;width:68px;height:68px;border-radius:50%;flex-shrink:0;position:relative;display:grid;place-items:center;
-background:conic-gradient(var(--accent) calc(var(--p)*1%),var(--line) 0);transition:--p 1.8s var(--ease)}
-.lang-ring::before{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--panel)}
-.lang-ring span{position:relative;font-family:var(--font-h);font-weight:700;font-size:14px}
 .lang h4{font-family:var(--font-h);font-size:18px;font-weight:600}
 .lvl{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-size:13px;font-weight:500;padding:4px 11px;border-radius:999px;border:1px solid var(--accent-line);color:#CFE4FF;background:var(--accent-soft);animation:badgePulse 3s ease-in-out infinite}
 .lvl::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
@@ -564,33 +553,38 @@ backed by <strong>4+ years</strong> running digital marketing for an online bran
 <h2 class="title">What I bring to the team</h2>
 <p>Core strengths from internships, academic projects and running a business.</p>
 </div>
+<div class="demo-grid" aria-label="Three programming languages in practice">
+<article class="demo panel"><h3>TypeScript</h3><p>Built the React interface and Node.js APIs for resource booking and enrollment in the MPMA ERP system.</p><a class="project-link" href="#projects">See the MPMA ERP demo</a></article>
+<article class="demo panel"><h3>Java</h3><p>Worked on the facilities booking module for a university team project built with Spring Boot.</p><a class="project-link" href="https://github.com/mcord2002/it3030-paf-2026-smart-campus-group07">See the Smart Campus repository</a></article>
+<article class="demo panel"><h3>PHP</h3><p>Developed and maintained Laravel features for employee letter requests and approvals.</p><a class="project-link" href="https://github.com/Kalana997/HRIS-Letter-Request-System-SLPA">See the SLPA HRIS repository</a></article>
+</div>
 <div class="skills-grid">
 <div class="skill-panel panel reveal-left">
 <h3><svg class="ico"><use href="#i-code"/></svg>Engineering</h3>
-<div class="skill"><div class="skill-top"><div><span>Full-Stack Web Development</span><small>React · Node.js · Express · Spring Boot · Laravel · Vue</small></div><em class="lvl-tag" data-w="88"></em></div><div class="bar"><i data-w="88"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>Java &amp; Spring Boot</span><small>Spring Security · JWT · REST</small></div><em class="lvl-tag" data-w="85"></em></div><div class="bar"><i data-w="85"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>JavaScript / TypeScript</span><small>React 19 · Next.js · Node.js</small></div><em class="lvl-tag" data-w="85"></em></div><div class="bar"><i data-w="85"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>REST APIs &amp; Authentication</span><small>JWT · OAuth 2.0 · RBAC · Postman</small></div><em class="lvl-tag" data-w="86"></em></div><div class="bar"><i data-w="86"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>SQL &amp; Databases</span><small>MySQL · MariaDB · Oracle · MongoDB</small></div><em class="lvl-tag" data-w="82"></em></div><div class="bar"><i data-w="82"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>DevOps &amp; CI/CD</span><small>Docker · GitHub Actions · Git</small></div><em class="lvl-tag" data-w="72"></em></div><div class="bar"><i data-w="72"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>Python &amp; Frappe / ERPNext</span><small>ERP support · scheduled jobs</small></div><em class="lvl-tag" data-w="72"></em></div><div class="bar"><i data-w="72"></i></div></div>
+<div class="skill"><div class="skill-top"><div><span>Full-Stack Web Development</span><small>Built the MPMA ERP booking and enrollment workflows with React, Node.js and Express.</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>Java &amp; Spring Boot</span><small>Used in Smart Campus Operations Hub for a facilities and booking platform.</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>JavaScript / TypeScript</span><small>Used TypeScript and React to build the MPMA ERP interface and Node.js APIs.</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>REST APIs &amp; Authentication</span><small>JWT · OAuth 2.0 · RBAC · Postman</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>SQL &amp; Databases</span><small>MySQL · MariaDB · Oracle · MongoDB</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>DevOps &amp; CI/CD</span><small>Docker · GitHub Actions · Git</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>Python &amp; Frappe / ERPNext</span><small>Supported Frappe/ERPNext at XSoftUs and investigated failed background jobs.</small></div></div></div>
 </div>
 <div class="skill-panel panel reveal-right">
 <h3><svg class="ico"><use href="#i-briefcase"/></svg>Quality, support &amp; business</h3>
-<div class="skill"><div class="skill-top"><div><span>QA &amp; Test Automation</span><small>Playwright · functional · regression</small></div><em class="lvl-tag" data-w="86"></em></div><div class="bar"><i data-w="86"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>Application Support &amp; Troubleshooting</span><small>Incidents · logs · batch jobs · escalation</small></div><em class="lvl-tag" data-w="84"></em></div><div class="bar"><i data-w="84"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>Requirements &amp; Process Design</span><small>Approval workflows · documentation · demos</small></div><em class="lvl-tag" data-w="82"></em></div><div class="bar"><i data-w="82"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>Digital Marketing &amp; Social Campaigns</span><small>Facebook campaigns · content · engagement</small></div><em class="lvl-tag" data-w="85"></em></div><div class="bar"><i data-w="85"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>Data &amp; Reporting</span><small>Power BI · Power Query · DAX</small></div><em class="lvl-tag" data-w="76"></em></div><div class="bar"><i data-w="76"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>Networking Fundamentals</span><small>TCP/IP · routing &amp; switching · LAN/WAN</small></div><em class="lvl-tag" data-w="70"></em></div><div class="bar"><i data-w="70"></i></div></div>
-<div class="skill"><div class="skill-top"><div><span>Communication &amp; Teamwork</span><small>Written &amp; verbal English · Agile / Trello</small></div><em class="lvl-tag" data-w="88"></em></div><div class="bar"><i data-w="88"></i></div></div>
+<div class="skill"><div class="skill-top"><div><span>QA &amp; Test Automation</span><small>Playwright · functional · regression</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>Application Support &amp; Troubleshooting</span><small>Incidents · logs · batch jobs · escalation</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>Requirements &amp; Process Design</span><small>Approval workflows · documentation · demos</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>Digital Marketing &amp; Social Campaigns</span><small>Facebook campaigns · content · engagement</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>Data &amp; Reporting</span><small>Power BI · Power Query · DAX</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>Networking Fundamentals</span><small>TCP/IP · routing &amp; switching · LAN/WAN</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>Communication &amp; Teamwork</span><small>Written &amp; verbal English · Agile / Trello</small></div></div></div>
 </div>
 </div>
 <div class="chips-wrap panel reveal" id="chips">
 <h3>Tech stack &amp; tools</h3>
 <p>Technologies I've used across work and projects.</p>
 <div class="chip-groups">
-<div class="chip-group"><h5>Languages</h5><div class="chips"><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">SQL</span><span class="chip">C++</span><span class="chip">HTML</span><span class="chip">CSS</span></div></div>
+<div class="chip-group"><h5>Programming and web languages</h5><div class="chips"><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">PHP</span><span class="chip">SQL</span><span class="chip">C++</span><span class="chip">HTML</span><span class="chip">CSS</span></div></div>
 <div class="chip-group"><h5>Frameworks &amp; libraries</h5><div class="chips"><span class="chip">React 19</span><span class="chip">Next.js</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">Spring Boot</span><span class="chip">Spring Security</span><span class="chip">Laravel</span><span class="chip">Vue.js</span><span class="chip">Frappe</span><span class="chip">ERPNext</span><span class="chip">MERN Stack</span><span class="chip">React Native</span><span class="chip">Tailwind CSS</span><span class="chip">Sequelize</span><span class="chip">Apache PDFBox</span><span class="chip">Apache POI</span></div></div>
 <div class="chip-group"><h5>Databases, APIs &amp; security</h5><div class="chips"><span class="chip">MySQL</span><span class="chip">MariaDB</span><span class="chip">MongoDB</span><span class="chip">Oracle</span><span class="chip">REST APIs</span><span class="chip">JSON</span><span class="chip">JWT</span><span class="chip">OAuth 2.0</span><span class="chip">Role-Based Access Control</span></div></div>
 <div class="chip-group"><h5>Testing, DevOps &amp; tools</h5><div class="chips"><span class="chip">Playwright</span><span class="chip">Postman</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Microsoft Azure</span><span class="chip">AWS Cloud Foundations</span><span class="chip">Trello</span><span class="chip">Power BI</span><span class="chip">Power Query</span><span class="chip">DAX</span><span class="chip">Computer Vision</span></div></div>
@@ -802,8 +796,8 @@ backed by <strong>4+ years</strong> running digital marketing for an online bran
 </div>
 <h3 class="sub-h reveal"><svg class="ico"><use href="#i-globe"/></svg>Languages</h3>
 <div class="lang-wrap">
-<div class="lang panel reveal-left"><div class="lang-ring" data-p="100"><span>100%</span></div><div><h4>Sinhala</h4><span class="lvl">Native</span></div></div>
-<div class="lang panel reveal-right"><div class="lang-ring" data-p="85"><span>Pro</span></div><div><h4>English</h4><span class="lvl">Professional working proficiency</span></div></div>
+<div class="lang panel reveal-left"><div><h4>Sinhala</h4><span class="lvl">Native</span></div></div>
+<div class="lang panel reveal-right"><div><h4>English</h4><span class="lvl">Professional working proficiency</span></div></div>
 </div>
 <h3 class="sub-h reveal"><svg class="ico"><use href="#i-users"/></svg>References</h3>
 <div class="ref-grid">
@@ -1037,13 +1031,7 @@ card.style.transform = 'rotateY(' + (x * 10) + 'deg) rotateX(' + (-y * 10) + 'de
 });
 vis.addEventListener('mouseleave', () => card.style.transform = '');
 }
-/* ---------- SKILL LEVEL LABELS ---------- */
-$$('.lvl-tag').forEach(t => {
-const w = +t.dataset.w;
-t.textContent = w >= 84 ? 'Advanced' : w >= 76 ? 'Proficient' : 'Intermediate';
-if (w >= 84) t.classList.add('adv');
-});
-/* ---------- REVEAL, BARS, COUNTERS ---------- */
+/* ---------- REVEAL AND COUNTERS ---------- */
 const countUp = el => {
 const target = +el.dataset.count, s = performance.now();
 const step = t => { const k = Math.min(1, (t - s) / 1500); el.textContent = Math.round(target * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(step); };
@@ -1053,20 +1041,12 @@ function initReveal() {
 const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
 $$('.reveal,.reveal-left,.reveal-right,.reveal-scale').forEach(el => io.observe(el));
 $$('.chip').forEach((c, i) => c.style.setProperty('--i', i % 40));
-const sio = new IntersectionObserver(es => es.forEach(en => {
-if (!en.isIntersecting) return;
-const i = $('.bar i', en.target), bar = $('.bar', en.target);
-setTimeout(() => { i.style.width = i.dataset.w + '%'; setTimeout(() => bar.classList.add('done'), 1650); }, 120);
-sio.unobserve(en.target);
-}), { threshold: .5 });
-$$('.skill').forEach(s => sio.observe(s));
 const cio = new IntersectionObserver(es => es.forEach(en => {
 if (!en.isIntersecting) return;
 if (en.target.dataset.count) countUp(en.target);
-if (en.target.classList.contains('lang-ring')) en.target.style.setProperty('--p', en.target.dataset.p);
 cio.unobserve(en.target);
 }), { threshold: .4 });
-$$('[data-count],.lang-ring').forEach(el => cio.observe(el));
+$$('[data-count]').forEach(el => cio.observe(el));
 }
 /* ---------- MARQUEE ---------- */
 const mq = $('#marquee'), clone = $('.marquee-track', mq).cloneNode(true);
