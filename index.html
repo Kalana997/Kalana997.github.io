@@ -208,6 +208,9 @@ font-family:var(--font-h);font-weight:700;font-size:46px;letter-spacing:-.03em;c
 .skill:last-child{margin-bottom:0}
 .skill-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:9px;gap:12px}
 .skill-top span{font-weight:600;font-size:15px}
+.skill-score{color:var(--accent);font-size:14px;flex-shrink:0}
+.skill-bar{height:6px;border-radius:6px;background:var(--line);overflow:hidden}
+.skill-bar span{display:block;width:var(--score);height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--accent-ink),var(--accent))}
 .skill-top small{color:var(--dim);font-size:13px;display:block;font-weight:400;margin-top:1px}
 .skill-note{margin-top:18px;font-size:13.5px;color:var(--dim)}
 .chips-wrap{margin-top:24px;padding:30px}
@@ -551,7 +554,7 @@ backed by <strong>4+ years</strong> running digital marketing for an online bran
 <div class="section-head reveal">
 <span class="eyebrow">Skills</span>
 <h2 class="title">What I bring to the team</h2>
-<p>Core strengths from internships, academic projects and running a business.</p>
+<p>Self-assessed proficiency based on work, university projects, and hands-on practice.</p>
 </div>
 <div class="demo-grid" aria-label="Three programming languages in practice">
 <article class="demo panel"><h3>TypeScript</h3><p>Built the React interface and Node.js APIs for resource booking and enrollment in the MPMA ERP system.</p><a class="project-link" href="#projects">See the MPMA ERP demo</a></article>
@@ -561,23 +564,25 @@ backed by <strong>4+ years</strong> running digital marketing for an online bran
 <div class="skills-grid">
 <div class="skill-panel panel reveal-left">
 <h3><svg class="ico"><use href="#i-code"/></svg>Engineering</h3>
-<div class="skill"><div class="skill-top"><div><span>Full-Stack Web Development</span><small>Built the MPMA ERP booking and enrollment workflows with React, Node.js and Express.</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>Java &amp; Spring Boot</span><small>Used in Smart Campus Operations Hub for a facilities and booking platform.</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>JavaScript / TypeScript</span><small>Used TypeScript and React to build the MPMA ERP interface and Node.js APIs.</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>REST APIs &amp; Authentication</span><small>JWT · OAuth 2.0 · RBAC · Postman</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>SQL &amp; Databases</span><small>MySQL · MariaDB · Oracle · MongoDB</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>DevOps &amp; CI/CD</span><small>Docker · GitHub Actions · Git</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>Python &amp; Frappe / ERPNext</span><small>Supported Frappe/ERPNext at XSoftUs and investigated failed background jobs.</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>Full-Stack Web Development</span><small>Built the MPMA ERP booking and enrollment workflows with React, Node.js and Express.</small></div><strong class="skill-score">85%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:85%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>Java &amp; Spring Boot</span><small>Used in Smart Campus Operations Hub for a facilities and booking platform.</small></div><strong class="skill-score">90%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:90%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>JavaScript</span><small>React interfaces, Node.js services, and Playwright test automation.</small></div><strong class="skill-score">95%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:95%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>TypeScript</span><small>Used TypeScript and React to build the MPMA ERP interface and Node.js APIs.</small></div><strong class="skill-score">95%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:95%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>PHP &amp; Laravel</span><small>SLPA HRIS letter requests and approval workflows.</small></div><strong class="skill-score">90%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:90%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>REST APIs &amp; Authentication</span><small>JWT · OAuth 2.0 · RBAC · Postman</small></div><strong class="skill-score">85%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:85%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>SQL &amp; Databases</span><small>MySQL · MariaDB · Oracle · MongoDB</small></div><strong class="skill-score">90%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:90%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>DevOps &amp; CI/CD</span><small>Docker · GitHub Actions · Git</small></div><strong class="skill-score">80%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:80%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>Python &amp; Frappe / ERPNext</span><small>Supported Frappe/ERPNext at XSoftUs and investigated failed background jobs.</small></div><strong class="skill-score">90%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:90%"></span></div></div>
 </div>
 <div class="skill-panel panel reveal-right">
 <h3><svg class="ico"><use href="#i-briefcase"/></svg>Quality, support &amp; business</h3>
-<div class="skill"><div class="skill-top"><div><span>QA &amp; Test Automation</span><small>Playwright · functional · regression</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>Application Support &amp; Troubleshooting</span><small>Incidents · logs · batch jobs · escalation</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>Requirements &amp; Process Design</span><small>Approval workflows · documentation · demos</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>Digital Marketing &amp; Social Campaigns</span><small>Facebook campaigns · content · engagement</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>Data &amp; Reporting</span><small>Power BI · Power Query · DAX</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>Networking Fundamentals</span><small>TCP/IP · routing &amp; switching · LAN/WAN</small></div></div></div>
-<div class="skill"><div class="skill-top"><div><span>Communication &amp; Teamwork</span><small>Written &amp; verbal English · Agile / Trello</small></div></div></div>
+<div class="skill"><div class="skill-top"><div><span>QA &amp; Test Automation</span><small>Playwright · functional · regression</small></div><strong class="skill-score">85%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:85%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>Application Support &amp; Troubleshooting</span><small>Incidents · logs · batch jobs · escalation</small></div><strong class="skill-score">85%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:85%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>Requirements &amp; Process Design</span><small>Approval workflows · documentation · demos</small></div><strong class="skill-score">85%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:85%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>Digital Marketing &amp; Social Campaigns</span><small>Facebook campaigns · content · engagement</small></div><strong class="skill-score">85%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:85%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>Data &amp; Reporting</span><small>Power BI · Power Query · DAX</small></div><strong class="skill-score">80%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:80%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>Networking Fundamentals</span><small>TCP/IP · routing &amp; switching · LAN/WAN</small></div><strong class="skill-score">75%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:75%"></span></div></div>
+<div class="skill"><div class="skill-top"><div><span>Communication &amp; Teamwork</span><small>Written &amp; verbal English · Agile / Trello</small></div><strong class="skill-score">85%</strong></div><div class="skill-bar" aria-hidden="true"><span style="--score:85%"></span></div></div>
 </div>
 </div>
 <div class="chips-wrap panel reveal" id="chips">
